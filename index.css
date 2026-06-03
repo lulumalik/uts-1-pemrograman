@@ -1,0 +1,15 @@
+.list-disc {
+    list-style-type: disc;
+}
+
+td {
+    border: 1px solid #fff;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    border: 1px solid #fff;
+    padding: 8px;
+    text-align: center;
+}

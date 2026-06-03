@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- untuk mempermudah styling dengan tailwindcss -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="index.css">
+    <!--
+        Nama: Lulu Maulana Malik
+        NIM: 250401010517
+        Kelas: IF210
+        Mata Kuliah: Pemrograman Web
+    -->
+</head>
+
+<body>
+    <div class="h-screen w-screen overflow-auto bg-black text-white">
+        <div class="max-w-7xl mx-auto p-12">
+            <!-- navbar atas -->
+            <div class="text-center">
+                <img src="./foto_profile.jpg" alt="foto_profile" class="w-44 h-44 rounded-full mx-auto mb-4" />
+                <h1 class="text-4xl font-bold">Lulu Maulana Malik</h1>
+                <p class="text-lg pb-2">
+                    Saya merupakan seorang <b>fullstack developer</b> yang memiliki keahlian dalam pengembangan aplikasi
+                    <i>web</i>
+                    dan <i>mobile</i>. serta menguasi beberapa bahasa pemrograman seperti <strong>Java</strong>,
+                    <strong>NodeJS</strong>, dan <strong>PHP</strong>.
+                </p>
+                <p class="border-t border-white/20 pt-2"><small>Sukasari Nomor 34 Kecamatan Cibiru Keluarahan Pasirbiru
+                        Kota Bandung</small></p>
+            </div>
+            <!-- section untuk skill pemrograman -->
+            <div class="grid grid-cols-3 gap-12 mt-12">
+                <div>
+                    <div class="h-32 flex items-center justify-center bg-white rounded-full">
+                        <img src="./assets/java.png" alt="java" class="w-32" />
+                    </div>
+                    <h3 class="text-lg font-bold text-center mt-4">
+                        <a href="https://www.java.com/en/" class="underline">JAVA</a>
+                    </h3>
+                    <!-- skill set -->
+                    <ul class="mt-4">
+                        <li class="list-disc">Java Android Setup Tools</li>
+                        <li class="list-disc">Java Spring Boot Framework</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="h-32 flex items-center justify-center bg-white rounded-full">
+                        <img src="./assets/nodejs.png" alt="nodejs" class="w-32" />
+                    </div>
+                    <h3 class="text-lg font-bold text-center mt-4">
+                        <a href="https://www.nodejs.org/ " class="underline">NODEJS</a>
+                    </h3>
+                    <!-- skill set -->
+                    <ul class="mt-4">
+                        <li class="list-disc">NodeJS Express Framework</li>
+                        <li class="list-disc">NodeJS MySQL, SQL Server, PostgreSQL</li>
+                        <li class="list-disc">NodeJS Microservices</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="h-32 flex items-center justify-center bg-white rounded-full">
+                        <img src="./assets/php.png" alt="php" class="w-32" />
+                    </div>
+                    <h3 class="text-lg font-bold text-center mt-4">
+                        <a href="https://www.php.net/" class="underline">PHP</a>
+                    </h3>
+                    <!-- skill set -->
+                    <ul class="mt-4">
+                        <li class="list-disc">PHP Laravel Framework</li>
+                        <li class="list-disc">PHP MySQL, SQL Server, PostgreSQL</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- section untuk pengalaman kerja -->
+            <div class="grid grid-cols-2 gap-4 mt-4">
+                <div>
+                    <h5 class="text-2xl font-bold text-center mt-12">Pengalaman Pekerjaan</h5>
+                    <table class="w-full mt-4">
+                        <thead>
+                            <tr>
+                                <th>Perusahaan</th>
+                                <th>Posisi</th>
+                                <th>Tahun</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>PT. Lingkar Reksa Geodata</td>
+                                <td>Frontend Developer</td>
+                                <td>2018 - 2024</td>
+                            </tr>
+                            <tr>
+                                <td>PT. Citta Parama Guna</td>
+                                <td>Fullstack Developer</td>
+                                <td>2025 - 2026</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div>
+                    <h5 class="text-2xl font-bold text-center mt-12">Portofolio</h5>
+                    <table class="w-full mt-4">
+                        <thead>
+                            <tr>
+                                <th>Nama Project</th>
+                                <th>Link</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Aplikasi Kursus Online</td>
+                                <td><a href="https://pratisthaindonesia.com/" class="underline">Pratistha Indonesia</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Aplikasi Paper Review</td>
+                                <td><a href="https://konference.id" class="underline">Konference.id</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
